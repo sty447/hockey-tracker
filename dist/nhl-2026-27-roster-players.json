@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T11:51:48.620803+00:00",
+  "asOf": "2026-11-28T20:08:33.820182+00:00",
   "players": [
     {
       "id": "8484153",
@@ -52,12 +52,6 @@
     {
       "id": "8485400",
       "name": "Roger McQueen",
-      "team": "ANA",
-      "position": "F"
-    },
-    {
-      "id": "8484201",
-      "name": "Nico Myatovic",
       "team": "ANA",
       "position": "F"
     },
@@ -352,12 +346,6 @@
     {
       "id": "8482097",
       "name": "Jack Quinn",
-      "team": "BUF",
-      "position": "F"
-    },
-    {
-      "id": "8477839",
-      "name": "Conor Sheary",
       "team": "BUF",
       "position": "F"
     },
@@ -1322,8 +1310,8 @@
       "position": "F"
     },
     {
-      "id": "8480879",
-      "name": "Jacob Bernard-Docker",
+      "id": "8480196",
+      "name": "Jacob Bryson",
       "team": "DET",
       "position": "D"
     },
@@ -2164,12 +2152,6 @@
     {
       "id": "8481593",
       "name": "Jayden Struble",
-      "team": "NSH",
-      "position": "D"
-    },
-    {
-      "id": "8482806",
-      "name": "William Trudeau",
       "team": "NSH",
       "position": "D"
     },
@@ -3488,6 +3470,12 @@
       "position": "F"
     },
     {
+      "id": "8482518",
+      "name": "Lucas Mercuri",
+      "team": "TBL",
+      "position": "F"
+    },
+    {
       "id": "8481624",
       "name": "Ilya Mikheyev",
       "team": "TBL",
@@ -3968,6 +3956,12 @@
       "position": "F"
     },
     {
+      "id": "8481163",
+      "name": "Chase Wouters",
+      "team": "VAN",
+      "position": "F"
+    },
+    {
       "id": "8478465",
       "name": "Guillaume Brisebois",
       "team": "VAN",
@@ -4430,6 +4424,12 @@
       "position": "D"
     },
     {
+      "id": "8477839",
+      "name": "Conor Sheary",
+      "team": "BUF",
+      "position": "F"
+    },
+    {
       "id": "8478904",
       "name": "Steven Lorentz",
       "team": "CBJ",
@@ -4574,12 +4574,6 @@
       "position": "D"
     },
     {
-      "id": "8480196",
-      "name": "Jacob Bryson",
-      "team": "DET",
-      "position": "D"
-    },
-    {
       "id": "8478424",
       "name": "Jansen Harkins",
       "team": "TBL",
@@ -4692,6 +4686,12 @@
       "name": "Jack Finley",
       "team": "STL",
       "position": "F"
+    },
+    {
+      "id": "8480879",
+      "name": "Jacob Bernard-Docker",
+      "team": "DET",
+      "position": "D"
     },
     {
       "id": "8482103",
@@ -5526,6 +5526,18 @@
       "name": "Xavier Parent",
       "team": "NJD",
       "position": "F"
+    },
+    {
+      "id": "8484201",
+      "name": "Nico Myatovic",
+      "team": "ANA",
+      "position": "F"
+    },
+    {
+      "id": "8482806",
+      "name": "William Trudeau",
+      "team": "NSH",
+      "position": "D"
     },
     {
       "id": "8482674",

@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-11-28T11:51:48.620803+00:00",
+  "asOf": "2026-11-28T20:08:33.820182+00:00",
   "trades": {
     "asOf": "2026-11-28",
-    "checkedAt": "2026-11-28T20:08:25.758691+00:00",
+    "checkedAt": "2026-11-28T20:08:33.820182+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -570,7 +570,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-11-28T11:51:48.620803+00:00",
+    "asOf": "2026-11-28T20:08:33.820182+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -583,7 +583,6 @@
           "8473986",
           "8482408",
           "8485400",
-          "8484201",
           "8481754",
           "8480068",
           "8484762",
@@ -591,6 +590,7 @@
           "8478366",
           "8485512",
           "8483444",
+          "8484201",
           "8486052",
           "8482081",
           "8480468",
@@ -672,9 +672,9 @@
           "8480064",
           "8483500",
           "8482097",
-          "8477839",
           "8479420",
           "8475722",
+          "8477839",
           "8484255",
           "8477419",
           "8482479"
@@ -858,8 +858,8 @@
         ],
         "goalies": [
           "8478406",
-          "8475809",
-          "8481529"
+          "8481529",
+          "8475809"
         ]
       },
       "CBJ": {
@@ -961,7 +961,7 @@
           "8480326"
         ],
         "defensemen": [
-          "8480879",
+          "8480196",
           "8475279",
           "8477971",
           "8475753",
@@ -971,7 +971,7 @@
           "8482171",
           "8482762",
           "8484223",
-          "8480196"
+          "8480879"
         ],
         "goalies": [
           "8476434",
@@ -1210,11 +1210,11 @@
           "8480246",
           "8476869",
           "8481593",
-          "8482806",
           "8482482",
           "8482715",
           "8482072",
-          "8481715"
+          "8481715",
+          "8482806"
         ],
         "goalies": [
           "8481020",
@@ -1609,6 +1609,7 @@
           "8479542",
           "8480995",
           "8476453",
+          "8482518",
           "8481624",
           "8484770",
           "8478010",
@@ -1741,6 +1742,7 @@
           "8484901",
           "8481133",
           "8482079",
+          "8481163",
           "8476907",
           "8485385"
         ],
@@ -1889,7 +1891,7 @@
     "tradesAsOf": "2026-11-28"
   },
   "skaters": {
-    "asOf": "2026-11-28T11:51:48.620803+00:00",
+    "asOf": "2026-11-28T20:08:33.820182+00:00",
     "players": [
       {
         "id": "8484153",
@@ -1942,12 +1944,6 @@
       {
         "id": "8485400",
         "name": "Roger McQueen",
-        "team": "ANA",
-        "position": "F"
-      },
-      {
-        "id": "8484201",
-        "name": "Nico Myatovic",
         "team": "ANA",
         "position": "F"
       },
@@ -2242,12 +2238,6 @@
       {
         "id": "8482097",
         "name": "Jack Quinn",
-        "team": "BUF",
-        "position": "F"
-      },
-      {
-        "id": "8477839",
-        "name": "Conor Sheary",
         "team": "BUF",
         "position": "F"
       },
@@ -3212,8 +3202,8 @@
         "position": "F"
       },
       {
-        "id": "8480879",
-        "name": "Jacob Bernard-Docker",
+        "id": "8480196",
+        "name": "Jacob Bryson",
         "team": "DET",
         "position": "D"
       },
@@ -4054,12 +4044,6 @@
       {
         "id": "8481593",
         "name": "Jayden Struble",
-        "team": "NSH",
-        "position": "D"
-      },
-      {
-        "id": "8482806",
-        "name": "William Trudeau",
         "team": "NSH",
         "position": "D"
       },
@@ -5378,6 +5362,12 @@
         "position": "F"
       },
       {
+        "id": "8482518",
+        "name": "Lucas Mercuri",
+        "team": "TBL",
+        "position": "F"
+      },
+      {
         "id": "8481624",
         "name": "Ilya Mikheyev",
         "team": "TBL",
@@ -5858,6 +5848,12 @@
         "position": "F"
       },
       {
+        "id": "8481163",
+        "name": "Chase Wouters",
+        "team": "VAN",
+        "position": "F"
+      },
+      {
         "id": "8478465",
         "name": "Guillaume Brisebois",
         "team": "VAN",
@@ -6320,6 +6316,12 @@
         "position": "D"
       },
       {
+        "id": "8477839",
+        "name": "Conor Sheary",
+        "team": "BUF",
+        "position": "F"
+      },
+      {
         "id": "8478904",
         "name": "Steven Lorentz",
         "team": "CBJ",
@@ -6464,12 +6466,6 @@
         "position": "D"
       },
       {
-        "id": "8480196",
-        "name": "Jacob Bryson",
-        "team": "DET",
-        "position": "D"
-      },
-      {
         "id": "8478424",
         "name": "Jansen Harkins",
         "team": "TBL",
@@ -6582,6 +6578,12 @@
         "name": "Jack Finley",
         "team": "STL",
         "position": "F"
+      },
+      {
+        "id": "8480879",
+        "name": "Jacob Bernard-Docker",
+        "team": "DET",
+        "position": "D"
       },
       {
         "id": "8482103",
@@ -7418,6 +7420,18 @@
         "position": "F"
       },
       {
+        "id": "8484201",
+        "name": "Nico Myatovic",
+        "team": "ANA",
+        "position": "F"
+      },
+      {
+        "id": "8482806",
+        "name": "William Trudeau",
+        "team": "NSH",
+        "position": "D"
+      },
+      {
         "id": "8482674",
         "name": "Tyler Boucher",
         "team": "OTT",
@@ -7637,7 +7651,7 @@
     "tradesAsOf": "2026-11-28"
   },
   "goalies": {
-    "asOf": "2026-11-28T11:51:48.620803+00:00",
+    "asOf": "2026-11-28T20:08:33.820182+00:00",
     "goalies": [
       {
         "id": "8476316",
@@ -7712,6 +7726,11 @@
       {
         "id": "8478406",
         "name": "Mackenzie Blackwood",
+        "team": "COL"
+      },
+      {
+        "id": "8481529",
+        "name": "Trent Miner",
         "team": "COL"
       },
       {
@@ -7910,6 +7929,11 @@
         "team": "SEA"
       },
       {
+        "id": "8483668",
+        "name": "Nikke Kokko",
+        "team": "SEA"
+      },
+      {
         "id": "8476412",
         "name": "Jordan Binnington",
         "team": "STL"
@@ -8005,11 +8029,6 @@
         "team": "NYR"
       },
       {
-        "id": "8481529",
-        "name": "Trent Miner",
-        "team": "COL"
-      },
-      {
         "id": "8478007",
         "name": "Elvis Merzlikins",
         "team": "TOR"
@@ -8038,11 +8057,6 @@
         "id": "8482783",
         "name": "Aleksei Kolosov",
         "team": "PHI"
-      },
-      {
-        "id": "8483668",
-        "name": "Nikke Kokko",
-        "team": "SEA"
       },
       {
         "id": "8484910",
@@ -8141,6 +8155,5 @@
       }
     ],
     "tradesAsOf": "2026-11-28"
-  },
-  "tradeCheckedAt": "2026-11-28T20:08:25.758691+00:00"
+  }
 }
