@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T20:08:33.820182+00:00",
+  "asOf": "2026-11-29T01:19:38.276195+00:00",
   "players": [
     {
       "id": "8484153",
@@ -1390,6 +1390,12 @@
     {
       "id": "8480842",
       "name": "Filip Hallander",
+      "team": "EDM",
+      "position": "F"
+    },
+    {
+      "id": "8483455",
+      "name": "Isaac Howard",
       "team": "EDM",
       "position": "F"
     },
@@ -4676,12 +4682,6 @@
       "position": "F"
     },
     {
-      "id": "8483455",
-      "name": "Isaac Howard",
-      "team": "EDM",
-      "position": "F"
-    },
-    {
       "id": "8482090",
       "name": "Jack Finley",
       "team": "STL",
@@ -5756,5 +5756,5 @@
       "position": "D"
     }
   ],
-  "tradesAsOf": "2026-11-28"
+  "tradesAsOf": "2026-11-29"
 }

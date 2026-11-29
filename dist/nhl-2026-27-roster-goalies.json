@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T20:08:33.820182+00:00",
+  "asOf": "2026-11-29T01:19:38.276195+00:00",
   "goalies": [
     {
       "id": "8476316",
@@ -357,6 +357,11 @@
       "team": "WSH"
     },
     {
+      "id": "8483532",
+      "name": "Clay Stevenson",
+      "team": "WSH"
+    },
+    {
       "id": "8480313",
       "name": "Logan Thompson",
       "team": "WSH"
@@ -447,11 +452,6 @@
       "team": "VGK"
     },
     {
-      "id": "8483532",
-      "name": "Clay Stevenson",
-      "team": "WSH"
-    },
-    {
       "id": "8483114",
       "name": "Thomas Milic",
       "team": "WPG"
@@ -502,5 +502,5 @@
       "team": "NSH"
     }
   ],
-  "tradesAsOf": "2026-11-28"
+  "tradesAsOf": "2026-11-29"
 }
