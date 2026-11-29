@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T10:27:59.690672+00:00",
+  "asOf": "2026-11-29T19:16:28.372899+00:00",
   "goalies": [
     {
       "id": "8476316",
@@ -74,11 +74,6 @@
     {
       "id": "8478406",
       "name": "Mackenzie Blackwood",
-      "team": "COL"
-    },
-    {
-      "id": "8481529",
-      "name": "Trent Miner",
       "team": "COL"
     },
     {
@@ -380,6 +375,11 @@
       "id": "8482821",
       "name": "Arvid Soderblom",
       "team": "NYR"
+    },
+    {
+      "id": "8481529",
+      "name": "Trent Miner",
+      "team": "COL"
     },
     {
       "id": "8478007",
