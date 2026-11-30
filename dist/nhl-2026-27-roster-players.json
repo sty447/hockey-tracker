@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T19:16:28.372899+00:00",
+  "asOf": "2026-11-30T01:24:55.126361+00:00",
   "players": [
     {
       "id": "8484153",
@@ -138,12 +138,6 @@
       "name": "Stian Solberg",
       "team": "ANA",
       "position": "D"
-    },
-    {
-      "id": "8479591",
-      "name": "Michael Eyssimont",
-      "team": "BOS",
-      "position": "F"
     },
     {
       "id": "8479987",
@@ -3350,12 +3344,6 @@
       "position": "F"
     },
     {
-      "id": "8477573",
-      "name": "Nathan Walker",
-      "team": "STL",
-      "position": "F"
-    },
-    {
       "id": "8482111",
       "name": "Justin Barron",
       "team": "STL",
@@ -4424,6 +4412,12 @@
       "position": "F"
     },
     {
+      "id": "8479591",
+      "name": "Michael Eyssimont",
+      "team": "BOS",
+      "position": "F"
+    },
+    {
       "id": "8478904",
       "name": "Steven Lorentz",
       "team": "CBJ",
@@ -4511,6 +4505,12 @@
       "id": "8478046",
       "name": "Danton Heinen",
       "team": "CBJ",
+      "position": "F"
+    },
+    {
+      "id": "8477573",
+      "name": "Nathan Walker",
+      "team": "STL",
       "position": "F"
     },
     {
@@ -5756,5 +5756,5 @@
       "position": "D"
     }
   ],
-  "tradesAsOf": "2026-11-29"
+  "tradesAsOf": "2026-11-30"
 }
