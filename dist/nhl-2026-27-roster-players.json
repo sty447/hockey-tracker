@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T19:23:31.803945+00:00",
+  "asOf": "2026-12-02T16:11:08.373026+00:00",
   "players": [
     {
       "id": "8484153",
@@ -1910,12 +1910,6 @@
       "position": "F"
     },
     {
-      "id": "8482132",
-      "name": "Brett Berard",
-      "team": "MTL",
-      "position": "F"
-    },
-    {
       "id": "8482737",
       "name": "Zachary Bolduc",
       "team": "MTL",
@@ -2200,6 +2194,12 @@
     {
       "id": "8481721",
       "name": "Arseny Gritsyuk",
+      "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8484177",
+      "name": "Lenni Hameenaho",
       "team": "NJD",
       "position": "F"
     },
@@ -2762,12 +2762,6 @@
       "position": "F"
     },
     {
-      "id": "8483787",
-      "name": "Cole Knuble",
-      "team": "PHI",
-      "position": "F"
-    },
-    {
       "id": "8478439",
       "name": "Travis Konecny",
       "team": "PHI",
@@ -3152,6 +3146,12 @@
       "position": "F"
     },
     {
+      "id": "8483442",
+      "name": "Jagger Firkus",
+      "team": "SEA",
+      "position": "F"
+    },
+    {
       "id": "8477919",
       "name": "Frederick Gaudreau",
       "team": "SEA",
@@ -3184,6 +3184,12 @@
     {
       "id": "8483570",
       "name": "Ben Meyers",
+      "team": "SEA",
+      "position": "F"
+    },
+    {
+      "id": "8483497",
+      "name": "Jani Nyman",
       "team": "SEA",
       "position": "F"
     },
@@ -3410,6 +3416,12 @@
       "position": "D"
     },
     {
+      "id": "8481720",
+      "name": "Nick Abruzzese",
+      "team": "TBL",
+      "position": "F"
+    },
+    {
       "id": "8478519",
       "name": "Anthony Cirelli",
       "team": "TBL",
@@ -3554,12 +3566,6 @@
       "position": "F"
     },
     {
-      "id": "8482153",
-      "name": "Brendan Brisson",
-      "team": "TOR",
-      "position": "F"
-    },
-    {
       "id": "8484158",
       "name": "Easton Cowan",
       "team": "TOR",
@@ -3662,12 +3668,6 @@
       "position": "D"
     },
     {
-      "id": "8484287",
-      "name": "Cole McWard",
-      "team": "TOR",
-      "position": "D"
-    },
-    {
       "id": "8477541",
       "name": "Dakota Mermis",
       "team": "TOR",
@@ -3760,12 +3760,6 @@
     {
       "id": "8480855",
       "name": "Jack McBain",
-      "team": "UTA",
-      "position": "F"
-    },
-    {
-      "id": "8481827",
-      "name": "Ben McCartney",
       "team": "UTA",
       "position": "F"
     },
@@ -4616,12 +4610,6 @@
       "position": "F"
     },
     {
-      "id": "8484177",
-      "name": "Lenni Hameenaho",
-      "team": "NJD",
-      "position": "F"
-    },
-    {
       "id": "8482117",
       "name": "Lukas Reichel",
       "team": "BOS",
@@ -4638,12 +4626,6 @@
       "name": "Hunter Brzustewicz",
       "team": "CGY",
       "position": "D"
-    },
-    {
-      "id": "8483497",
-      "name": "Jani Nyman",
-      "team": "SEA",
-      "position": "F"
     },
     {
       "id": "8481556",
@@ -4976,6 +4958,12 @@
       "position": "F"
     },
     {
+      "id": "8482153",
+      "name": "Brendan Brisson",
+      "team": "TOR",
+      "position": "F"
+    },
+    {
       "id": "8478452",
       "name": "Caleb Jones",
       "team": "BUF",
@@ -5192,6 +5180,12 @@
       "position": "F"
     },
     {
+      "id": "8482132",
+      "name": "Brett Berard",
+      "team": "MTL",
+      "position": "F"
+    },
+    {
       "id": "8481517",
       "name": "Brett Leason",
       "team": "SJS",
@@ -5201,6 +5195,12 @@
       "id": "8482781",
       "name": "Carson Lambos",
       "team": "MIN",
+      "position": "D"
+    },
+    {
+      "id": "8484287",
+      "name": "Cole McWard",
+      "team": "TOR",
       "position": "D"
     },
     {
@@ -5546,6 +5546,18 @@
       "position": "F"
     },
     {
+      "id": "8483787",
+      "name": "Cole Knuble",
+      "team": "PHI",
+      "position": "F"
+    },
+    {
+      "id": "8481827",
+      "name": "Ben McCartney",
+      "team": "UTA",
+      "position": "F"
+    },
+    {
       "id": "8484201",
       "name": "Nico Myatovic",
       "team": "ANA",
@@ -5580,12 +5592,6 @@
       "name": "Noah Warren",
       "team": "ANA",
       "position": "D"
-    },
-    {
-      "id": "8483442",
-      "name": "Jagger Firkus",
-      "team": "SEA",
-      "position": "F"
     },
     {
       "id": "8482942",

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T19:23:31.803945+00:00",
+  "asOf": "2026-12-02T16:11:08.373026+00:00",
   "goalies": [
     {
       "id": "8476316",
@@ -297,11 +297,6 @@
       "team": "TBL"
     },
     {
-      "id": "8482515",
-      "name": "Artur Akhtyamov",
-      "team": "TOR"
-    },
-    {
       "id": "8475683",
       "name": "Sergei Bobrovsky",
       "team": "TOR"
@@ -430,6 +425,11 @@
       "id": "8480051",
       "name": "Cayden Primeau",
       "team": "CAR"
+    },
+    {
+      "id": "8482515",
+      "name": "Artur Akhtyamov",
+      "team": "TOR"
     },
     {
       "id": "8477970",
