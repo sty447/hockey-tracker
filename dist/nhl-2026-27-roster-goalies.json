@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T16:11:08.373026+00:00",
+  "asOf": "2026-12-03T18:13:49.669659+00:00",
   "goalies": [
     {
       "id": "8476316",
@@ -154,11 +154,6 @@
     {
       "id": "8479406",
       "name": "Filip Gustavsson",
-      "team": "MIN"
-    },
-    {
-      "id": "8475717",
-      "name": "Calvin Pickard",
       "team": "MIN"
     },
     {
@@ -382,6 +377,11 @@
       "team": "TOR"
     },
     {
+      "id": "8475717",
+      "name": "Calvin Pickard",
+      "team": "MIN"
+    },
+    {
       "id": "8477831",
       "name": "Pheonix Copley",
       "team": "CBJ"
@@ -415,11 +415,6 @@
       "id": "8477990",
       "name": "Brandon Halverson",
       "team": "DAL"
-    },
-    {
-      "id": "8477992",
-      "name": "Jonas Johansson",
-      "team": "OTT"
     },
     {
       "id": "8480051",
@@ -500,6 +495,11 @@
       "id": "8483575",
       "name": "Matt Murray",
       "team": "NSH"
+    },
+    {
+      "id": "8477992",
+      "name": "Jonas Johansson",
+      "team": "OTT"
     }
   ],
   "tradesAsOf": "2026-12-03"
