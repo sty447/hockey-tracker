@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T18:13:49.669659+00:00",
+  "asOf": "2026-12-04T09:42:27.462021+00:00",
   "players": [
     {
       "id": "8484153",
@@ -3416,12 +3416,6 @@
       "position": "D"
     },
     {
-      "id": "8481720",
-      "name": "Nick Abruzzese",
-      "team": "TBL",
-      "position": "F"
-    },
-    {
       "id": "8478519",
       "name": "Anthony Cirelli",
       "team": "TBL",
@@ -3800,12 +3794,6 @@
       "position": "F"
     },
     {
-      "id": "8485010",
-      "name": "Gregor Biber",
-      "team": "UTA",
-      "position": "D"
-    },
-    {
       "id": "8480084",
       "name": "Nick DeSimone",
       "team": "UTA",
@@ -4054,6 +4042,12 @@
     {
       "id": "8476881",
       "name": "Tomas Hertl",
+      "team": "VGK",
+      "position": "F"
+    },
+    {
+      "id": "8482125",
+      "name": "Alexander Holtz",
       "team": "VGK",
       "position": "F"
     },
@@ -4571,12 +4565,6 @@
       "id": "8483731",
       "name": "Alex Bump",
       "team": "PHI",
-      "position": "F"
-    },
-    {
-      "id": "8482125",
-      "name": "Alexander Holtz",
-      "team": "VGK",
       "position": "F"
     },
     {
@@ -5544,6 +5532,18 @@
       "name": "Xavier Parent",
       "team": "NJD",
       "position": "F"
+    },
+    {
+      "id": "8481720",
+      "name": "Nick Abruzzese",
+      "team": "TBL",
+      "position": "F"
+    },
+    {
+      "id": "8485010",
+      "name": "Gregor Biber",
+      "team": "UTA",
+      "position": "D"
     },
     {
       "id": "8482922",
