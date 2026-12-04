@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T09:42:27.462021+00:00",
+  "asOf": "2026-12-04T19:07:51.982047+00:00",
   "players": [
     {
       "id": "8484153",
@@ -154,12 +154,6 @@
     {
       "id": "8485395",
       "name": "James Hagens",
-      "team": "BOS",
-      "position": "F"
-    },
-    {
-      "id": "8483930",
-      "name": "Ivan Ivan",
       "team": "BOS",
       "position": "F"
     },
@@ -460,6 +454,12 @@
     {
       "id": "8483609",
       "name": "Adam Klapka",
+      "team": "CGY",
+      "position": "F"
+    },
+    {
+      "id": "8479423",
+      "name": "Alex Nylander",
       "team": "CGY",
       "position": "F"
     },
@@ -1450,12 +1450,6 @@
     {
       "id": "8481617",
       "name": "Vasily Podkolzin",
-      "team": "EDM",
-      "position": "F"
-    },
-    {
-      "id": "8483512",
-      "name": "Matt Savoie",
       "team": "EDM",
       "position": "F"
     },
@@ -2882,6 +2876,12 @@
       "position": "F"
     },
     {
+      "id": "8482993",
+      "name": "Avery Hayes",
+      "team": "PIT",
+      "position": "F"
+    },
+    {
       "id": "8485414",
       "name": "Ben Kindel",
       "team": "PIT",
@@ -3112,12 +3112,6 @@
     {
       "id": "8475200",
       "name": "Dmitry Orlov",
-      "team": "SJS",
-      "position": "D"
-    },
-    {
-      "id": "8484421",
-      "name": "Eric Pohlkamp",
       "team": "SJS",
       "position": "D"
     },
@@ -4406,6 +4400,12 @@
       "position": "D"
     },
     {
+      "id": "8483512",
+      "name": "Matt Savoie",
+      "team": "EDM",
+      "position": "F"
+    },
+    {
       "id": "8477503",
       "name": "Max Domi",
       "team": "TOR",
@@ -4674,12 +4674,6 @@
       "name": "Urho Vaakanainen",
       "team": "NYR",
       "position": "D"
-    },
-    {
-      "id": "8482993",
-      "name": "Avery Hayes",
-      "team": "PIT",
-      "position": "F"
     },
     {
       "id": "8480870",
@@ -5028,6 +5022,12 @@
       "name": "Isaiah George",
       "team": "NYI",
       "position": "D"
+    },
+    {
+      "id": "8483930",
+      "name": "Ivan Ivan",
+      "team": "BOS",
+      "position": "F"
     },
     {
       "id": "8483728",
@@ -5532,6 +5532,12 @@
       "name": "Xavier Parent",
       "team": "NJD",
       "position": "F"
+    },
+    {
+      "id": "8484421",
+      "name": "Eric Pohlkamp",
+      "team": "SJS",
+      "position": "D"
     },
     {
       "id": "8481720",
