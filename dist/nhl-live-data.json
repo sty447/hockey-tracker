@@ -1,10 +1,27 @@
 {
   "asOf": "2026-12-04T19:07:51.982047+00:00",
   "trades": {
-    "asOf": "2026-12-04",
-    "checkedAt": "2026-12-04T19:07:51.982047+00:00",
+    "asOf": "2026-12-05",
+    "checkedAt": "2026-12-05T00:49:23.410768+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
+      {
+        "date": "2026-12-04",
+        "teams": [
+          {
+            "team": "NSH",
+            "receives": [
+              "Nino Niederreiter"
+            ]
+          },
+          {
+            "team": "WPG",
+            "receives": [
+              "Ilya Lyubushkin"
+            ]
+          }
+        ]
+      },
       {
         "date": "2026-11-23",
         "teams": [
@@ -8183,5 +8200,6 @@
       }
     ],
     "tradesAsOf": "2026-12-04"
-  }
+  },
+  "tradeCheckedAt": "2026-12-05T00:49:23.410768+00:00"
 }
