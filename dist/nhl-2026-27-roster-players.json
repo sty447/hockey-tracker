@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T10:46:07.236621+00:00",
+  "asOf": "2026-12-05T19:17:40.676618+00:00",
   "players": [
     {
       "id": "8484153",
@@ -1268,6 +1268,12 @@
       "position": "F"
     },
     {
+      "id": "8484160",
+      "name": "Nate Danielson",
+      "team": "DET",
+      "position": "F"
+    },
+    {
       "id": "8479337",
       "name": "Alex DeBrincat",
       "team": "DET",
@@ -1420,6 +1426,12 @@
     {
       "id": "8477953",
       "name": "Kasperi Kapanen",
+      "team": "EDM",
+      "position": "F"
+    },
+    {
+      "id": "8482759",
+      "name": "Viljami Marjala",
       "team": "EDM",
       "position": "F"
     },
@@ -2072,6 +2084,12 @@
       "position": "F"
     },
     {
+      "id": "8475799",
+      "name": "Nino Niederreiter",
+      "team": "NSH",
+      "position": "F"
+    },
+    {
       "id": "8475158",
       "name": "Ryan O'Reilly",
       "team": "NSH",
@@ -2117,12 +2135,6 @@
       "id": "8474600",
       "name": "Roman Josi",
       "team": "NSH",
-      "position": "D"
-    },
-    {
-      "id": "8480950",
-      "name": "Ilya Lyubushkin",
-      "team": "WPG",
       "position": "D"
     },
     {
@@ -2532,6 +2544,12 @@
       "name": "Mika Zibanejad",
       "team": "NYR",
       "position": "F"
+    },
+    {
+      "id": "8481743",
+      "name": "Marc Del Gaizo",
+      "team": "NYR",
+      "position": "D"
     },
     {
       "id": "8480434",
@@ -3404,6 +3422,12 @@
       "position": "F"
     },
     {
+      "id": "8482663",
+      "name": "Dylan Duke",
+      "team": "TBL",
+      "position": "F"
+    },
+    {
       "id": "8483447",
       "name": "Conor Geekie",
       "team": "TBL",
@@ -3472,6 +3496,12 @@
     {
       "id": "8484770",
       "name": "Sam O'Reilly",
+      "team": "TBL",
+      "position": "F"
+    },
+    {
+      "id": "8481592",
+      "name": "Jakob Pelletier",
       "team": "TBL",
       "position": "F"
     },
@@ -4298,12 +4328,6 @@
       "position": "F"
     },
     {
-      "id": "8475799",
-      "name": "Nino Niederreiter",
-      "team": "NSH",
-      "position": "F"
-    },
-    {
       "id": "8482149",
       "name": "Cole Perfetti",
       "team": "WPG",
@@ -4354,6 +4378,12 @@
     {
       "id": "8477938",
       "name": "Haydn Fleury",
+      "team": "WPG",
+      "position": "D"
+    },
+    {
+      "id": "8480950",
+      "name": "Ilya Lyubushkin",
       "team": "WPG",
       "position": "D"
     },
@@ -4619,12 +4649,6 @@
       "id": "8481237",
       "name": "Kyle MacLean",
       "team": "NYI",
-      "position": "F"
-    },
-    {
-      "id": "8484160",
-      "name": "Nate Danielson",
-      "team": "DET",
       "position": "F"
     },
     {
@@ -5204,12 +5228,6 @@
       "position": "F"
     },
     {
-      "id": "8482663",
-      "name": "Dylan Duke",
-      "team": "TBL",
-      "position": "F"
-    },
-    {
       "id": "8475795",
       "name": "Dylan McIlrath",
       "team": "WSH",
@@ -5262,12 +5280,6 @@
       "name": "Jake Livanavage",
       "team": "PIT",
       "position": "D"
-    },
-    {
-      "id": "8481592",
-      "name": "Jakob Pelletier",
-      "team": "TBL",
-      "position": "F"
     },
     {
       "id": "8484255",
@@ -5609,12 +5621,6 @@
       "id": "8482942",
       "name": "Alex Gagne",
       "team": "COL",
-      "position": "D"
-    },
-    {
-      "id": "8481743",
-      "name": "Marc Del Gaizo",
-      "team": "NYR",
       "position": "D"
     },
     {

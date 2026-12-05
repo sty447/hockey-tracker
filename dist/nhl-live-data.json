@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-05T10:46:07.236621+00:00",
+  "asOf": "2026-12-05T19:17:40.676618+00:00",
   "trades": {
     "asOf": "2026-12-05",
-    "checkedAt": "2026-12-05T19:17:28.318347+00:00",
+    "checkedAt": "2026-12-05T19:17:40.676618+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -587,7 +587,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-05T10:46:07.236621+00:00",
+    "asOf": "2026-12-05T19:17:40.676618+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -877,6 +877,7 @@
         ],
         "goalies": [
           "8478406",
+          "8484996",
           "8475809",
           "8481529"
         ]
@@ -966,6 +967,7 @@
           "8477456",
           "8477429",
           "8481523",
+          "8484160",
           "8479337",
           "8484471",
           "8483464",
@@ -973,7 +975,6 @@
           "8482802",
           "8479992",
           "8482078",
-          "8484160",
           "8481077",
           "8479942",
           "8484380",
@@ -1013,6 +1014,7 @@
           "8479368",
           "8478472",
           "8477953",
+          "8482759",
           "8478402",
           "8486161",
           "8476454",
@@ -1210,6 +1212,7 @@
           "8481535",
           "8477021",
           "8476539",
+          "8475799",
           "8475158",
           "8486189",
           "8483513",
@@ -1219,8 +1222,7 @@
           "8482103",
           "8483465",
           "8485405",
-          "8483696",
-          "8475799"
+          "8483696"
         ],
         "defensemen": [
           "8479980",
@@ -1347,6 +1349,7 @@
           "8484786"
         ],
         "defensemen": [
+          "8481743",
           "8480434",
           "8479323",
           "8478882",
@@ -1358,8 +1361,7 @@
           "8480001",
           "8482861",
           "8479395",
-          "8484169",
-          "8481743"
+          "8484169"
         ],
         "goalies": [
           "8482193",
@@ -1620,6 +1622,7 @@
       "TBL": {
         "forwards": [
           "8478519",
+          "8482663",
           "8483447",
           "8476878",
           "8482201",
@@ -1632,12 +1635,11 @@
           "8482518",
           "8481624",
           "8484770",
+          "8481592",
           "8478010",
           "8477149",
           "8479705",
           "8478424",
-          "8482663",
-          "8481592",
           "8481720"
         ],
         "defensemen": [
@@ -1912,7 +1914,7 @@
     "tradesAsOf": "2026-12-05"
   },
   "skaters": {
-    "asOf": "2026-12-05T10:46:07.236621+00:00",
+    "asOf": "2026-12-05T19:17:40.676618+00:00",
     "players": [
       {
         "id": "8484153",
@@ -3181,6 +3183,12 @@
         "position": "F"
       },
       {
+        "id": "8484160",
+        "name": "Nate Danielson",
+        "team": "DET",
+        "position": "F"
+      },
+      {
         "id": "8479337",
         "name": "Alex DeBrincat",
         "team": "DET",
@@ -3333,6 +3341,12 @@
       {
         "id": "8477953",
         "name": "Kasperi Kapanen",
+        "team": "EDM",
+        "position": "F"
+      },
+      {
+        "id": "8482759",
+        "name": "Viljami Marjala",
         "team": "EDM",
         "position": "F"
       },
@@ -3985,6 +3999,12 @@
         "position": "F"
       },
       {
+        "id": "8475799",
+        "name": "Nino Niederreiter",
+        "team": "NSH",
+        "position": "F"
+      },
+      {
         "id": "8475158",
         "name": "Ryan O'Reilly",
         "team": "NSH",
@@ -4030,12 +4050,6 @@
         "id": "8474600",
         "name": "Roman Josi",
         "team": "NSH",
-        "position": "D"
-      },
-      {
-        "id": "8480950",
-        "name": "Ilya Lyubushkin",
-        "team": "WPG",
         "position": "D"
       },
       {
@@ -4445,6 +4459,12 @@
         "name": "Mika Zibanejad",
         "team": "NYR",
         "position": "F"
+      },
+      {
+        "id": "8481743",
+        "name": "Marc Del Gaizo",
+        "team": "NYR",
+        "position": "D"
       },
       {
         "id": "8480434",
@@ -5317,6 +5337,12 @@
         "position": "F"
       },
       {
+        "id": "8482663",
+        "name": "Dylan Duke",
+        "team": "TBL",
+        "position": "F"
+      },
+      {
         "id": "8483447",
         "name": "Conor Geekie",
         "team": "TBL",
@@ -5385,6 +5411,12 @@
       {
         "id": "8484770",
         "name": "Sam O'Reilly",
+        "team": "TBL",
+        "position": "F"
+      },
+      {
+        "id": "8481592",
+        "name": "Jakob Pelletier",
         "team": "TBL",
         "position": "F"
       },
@@ -6211,12 +6243,6 @@
         "position": "F"
       },
       {
-        "id": "8475799",
-        "name": "Nino Niederreiter",
-        "team": "NSH",
-        "position": "F"
-      },
-      {
         "id": "8482149",
         "name": "Cole Perfetti",
         "team": "WPG",
@@ -6267,6 +6293,12 @@
       {
         "id": "8477938",
         "name": "Haydn Fleury",
+        "team": "WPG",
+        "position": "D"
+      },
+      {
+        "id": "8480950",
+        "name": "Ilya Lyubushkin",
         "team": "WPG",
         "position": "D"
       },
@@ -6532,12 +6564,6 @@
         "id": "8481237",
         "name": "Kyle MacLean",
         "team": "NYI",
-        "position": "F"
-      },
-      {
-        "id": "8484160",
-        "name": "Nate Danielson",
-        "team": "DET",
         "position": "F"
       },
       {
@@ -7117,12 +7143,6 @@
         "position": "F"
       },
       {
-        "id": "8482663",
-        "name": "Dylan Duke",
-        "team": "TBL",
-        "position": "F"
-      },
-      {
         "id": "8475795",
         "name": "Dylan McIlrath",
         "team": "WSH",
@@ -7175,12 +7195,6 @@
         "name": "Jake Livanavage",
         "team": "PIT",
         "position": "D"
-      },
-      {
-        "id": "8481592",
-        "name": "Jakob Pelletier",
-        "team": "TBL",
-        "position": "F"
       },
       {
         "id": "8484255",
@@ -7525,12 +7539,6 @@
         "position": "D"
       },
       {
-        "id": "8481743",
-        "name": "Marc Del Gaizo",
-        "team": "NYR",
-        "position": "D"
-      },
-      {
         "id": "8483012",
         "name": "Logan Morrison",
         "team": "SEA",
@@ -7696,7 +7704,7 @@
     "tradesAsOf": "2026-12-05"
   },
   "goalies": {
-    "asOf": "2026-12-05T10:46:07.236621+00:00",
+    "asOf": "2026-12-05T19:17:40.676618+00:00",
     "goalies": [
       {
         "id": "8476316",
@@ -7771,6 +7779,11 @@
       {
         "id": "8478406",
         "name": "Mackenzie Blackwood",
+        "team": "COL"
+      },
+      {
+        "id": "8484996",
+        "name": "Ilya Nabokov",
         "team": "COL"
       },
       {
@@ -8200,6 +8213,5 @@
       }
     ],
     "tradesAsOf": "2026-12-05"
-  },
-  "tradeCheckedAt": "2026-12-05T19:17:28.318347+00:00"
+  }
 }
