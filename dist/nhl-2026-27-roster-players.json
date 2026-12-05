@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T01:49:58.197871+00:00",
+  "asOf": "2026-12-05T10:46:07.236621+00:00",
   "players": [
     {
       "id": "8484153",
@@ -3188,12 +3188,6 @@
       "position": "F"
     },
     {
-      "id": "8485383",
-      "name": "Jake O'Brien",
-      "team": "SEA",
-      "position": "F"
-    },
-    {
       "id": "8482713",
       "name": "Mackie Samoskevich",
       "team": "SEA",
@@ -5531,6 +5525,12 @@
       "id": "8483841",
       "name": "Xavier Parent",
       "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8485383",
+      "name": "Jake O'Brien",
+      "team": "SEA",
       "position": "F"
     },
     {
