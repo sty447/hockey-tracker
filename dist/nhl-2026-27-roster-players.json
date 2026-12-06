@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T01:01:39.503769+00:00",
+  "asOf": "2026-12-06T08:54:53.749901+00:00",
   "players": [
     {
       "id": "8484153",
@@ -2440,12 +2440,6 @@
     {
       "id": "8477416",
       "name": "Oliver Bjorkstrand",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
-      "id": "8477320",
-      "name": "Anton Blidh",
       "team": "NYR",
       "position": "F"
     },
@@ -4961,6 +4955,12 @@
       "id": "8481065",
       "name": "Angus Crookshank",
       "team": "FLA",
+      "position": "F"
+    },
+    {
+      "id": "8477320",
+      "name": "Anton Blidh",
+      "team": "NYR",
       "position": "F"
     },
     {
