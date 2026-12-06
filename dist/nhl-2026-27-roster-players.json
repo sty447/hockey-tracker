@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T08:54:53.749901+00:00",
+  "asOf": "2026-12-06T17:55:28.309726+00:00",
   "players": [
     {
       "id": "8484153",
@@ -3416,12 +3416,6 @@
       "position": "F"
     },
     {
-      "id": "8482663",
-      "name": "Dylan Duke",
-      "team": "TBL",
-      "position": "F"
-    },
-    {
       "id": "8483447",
       "name": "Conor Geekie",
       "team": "TBL",
@@ -4052,12 +4046,6 @@
       "position": "F"
     },
     {
-      "id": "8482125",
-      "name": "Alexander Holtz",
-      "team": "VGK",
-      "position": "F"
-    },
-    {
       "id": "8479353",
       "name": "Brett Howden",
       "team": "VGK",
@@ -4583,6 +4571,12 @@
       "id": "8483731",
       "name": "Alex Bump",
       "team": "PHI",
+      "position": "F"
+    },
+    {
+      "id": "8482125",
+      "name": "Alexander Holtz",
+      "team": "VGK",
       "position": "F"
     },
     {
@@ -5225,6 +5219,12 @@
       "id": "8478211",
       "name": "Dryden Hunt",
       "team": "CGY",
+      "position": "F"
+    },
+    {
+      "id": "8482663",
+      "name": "Dylan Duke",
+      "team": "TBL",
       "position": "F"
     },
     {
