@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T19:17:40.676618+00:00",
+  "asOf": "2026-12-06T01:01:39.503769+00:00",
   "players": [
     {
       "id": "8484153",
@@ -138,12 +138,6 @@
       "name": "Stian Solberg",
       "team": "ANA",
       "position": "D"
-    },
-    {
-      "id": "8482213",
-      "name": "Riley Duran",
-      "team": "BOS",
-      "position": "F"
     },
     {
       "id": "8479987",
@@ -376,6 +370,12 @@
     {
       "id": "8476891",
       "name": "Matt Grzelcyk",
+      "team": "BUF",
+      "position": "D"
+    },
+    {
+      "id": "8478452",
+      "name": "Caleb Jones",
       "team": "BUF",
       "position": "D"
     },
@@ -4418,6 +4418,12 @@
       "position": "D"
     },
     {
+      "id": "8475765",
+      "name": "Vladimir Tarasenko",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
       "id": "8483512",
       "name": "Matt Savoie",
       "team": "EDM",
@@ -4968,12 +4974,6 @@
       "name": "Brendan Brisson",
       "team": "TOR",
       "position": "F"
-    },
-    {
-      "id": "8478452",
-      "name": "Caleb Jones",
-      "team": "BUF",
-      "position": "D"
     },
     {
       "id": "8478888",
@@ -5540,6 +5540,12 @@
       "position": "F"
     },
     {
+      "id": "8482213",
+      "name": "Riley Duran",
+      "team": "BOS",
+      "position": "F"
+    },
+    {
       "id": "8485383",
       "name": "Jake O'Brien",
       "team": "SEA",
@@ -5786,5 +5792,5 @@
       "position": "D"
     }
   ],
-  "tradesAsOf": "2026-12-05"
+  "tradesAsOf": "2026-12-06"
 }

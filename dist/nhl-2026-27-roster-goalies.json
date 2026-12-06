@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T19:17:40.676618+00:00",
+  "asOf": "2026-12-06T01:01:39.503769+00:00",
   "goalies": [
     {
       "id": "8476316",
@@ -232,6 +232,11 @@
       "team": "OTT"
     },
     {
+      "id": "8482783",
+      "name": "Aleksei Kolosov",
+      "team": "PHI"
+    },
+    {
       "id": "8478435",
       "name": "Dan Vladar",
       "team": "PHI"
@@ -407,11 +412,6 @@
       "team": "TBL"
     },
     {
-      "id": "8482783",
-      "name": "Aleksei Kolosov",
-      "team": "PHI"
-    },
-    {
       "id": "8484910",
       "name": "Victor Ostman",
       "team": "SEA"
@@ -507,5 +507,5 @@
       "team": "OTT"
     }
   ],
-  "tradesAsOf": "2026-12-05"
+  "tradesAsOf": "2026-12-06"
 }
