@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T17:55:28.309726+00:00",
+  "asOf": "2026-12-07T00:17:03.081926+00:00",
   "players": [
     {
       "id": "8484153",
@@ -1322,6 +1322,12 @@
       "position": "D"
     },
     {
+      "id": "8482762",
+      "name": "Simon Edvinsson",
+      "team": "DET",
+      "position": "D"
+    },
+    {
       "id": "8477971",
       "name": "Andreas Englund",
       "team": "DET",
@@ -2518,6 +2524,12 @@
     {
       "id": "8483669",
       "name": "Adam Sykora",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
+      "id": "8475765",
+      "name": "Vladimir Tarasenko",
       "team": "NYR",
       "position": "F"
     },
@@ -4364,12 +4376,6 @@
       "position": "D"
     },
     {
-      "id": "8480950",
-      "name": "Ilya Lyubushkin",
-      "team": "WPG",
-      "position": "D"
-    },
-    {
       "id": "8477504",
       "name": "Josh Morrissey",
       "team": "WPG",
@@ -4400,12 +4406,6 @@
       "position": "D"
     },
     {
-      "id": "8475765",
-      "name": "Vladimir Tarasenko",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
       "id": "8483512",
       "name": "Matt Savoie",
       "team": "EDM",
@@ -4428,12 +4428,6 @@
       "name": "Connor Zary",
       "team": "CGY",
       "position": "F"
-    },
-    {
-      "id": "8482762",
-      "name": "Simon Edvinsson",
-      "team": "DET",
-      "position": "D"
     },
     {
       "id": "8484223",
@@ -4578,6 +4572,12 @@
       "name": "Alexander Holtz",
       "team": "VGK",
       "position": "F"
+    },
+    {
+      "id": "8480950",
+      "name": "Ilya Lyubushkin",
+      "team": "WPG",
+      "position": "D"
     },
     {
       "id": "8475760",
@@ -5792,5 +5792,5 @@
       "position": "D"
     }
   ],
-  "tradesAsOf": "2026-12-06"
+  "tradesAsOf": "2026-12-07"
 }

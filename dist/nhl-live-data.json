@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-06T17:55:28.309726+00:00",
+  "asOf": "2026-12-07T00:17:03.081926+00:00",
   "trades": {
     "asOf": "2026-12-07",
-    "checkedAt": "2026-12-07T00:16:51.822607+00:00",
+    "checkedAt": "2026-12-07T00:17:03.081926+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -587,7 +587,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-06T17:55:28.309726+00:00",
+    "asOf": "2026-12-07T00:17:03.081926+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -982,13 +982,13 @@
         ],
         "defensemen": [
           "8475279",
+          "8482762",
           "8477971",
           "8475753",
           "8481607",
           "8483679",
           "8481542",
           "8482171",
-          "8482762",
           "8484223",
           "8480196",
           "8480879"
@@ -1340,10 +1340,10 @@
           "8482460",
           "8484136",
           "8483669",
+          "8475765",
           "8480009",
           "8480813",
           "8476459",
-          "8475765",
           "8481704",
           "8477320",
           "8475413",
@@ -1912,10 +1912,10 @@
         ]
       }
     },
-    "tradesAsOf": "2026-12-06"
+    "tradesAsOf": "2026-12-07"
   },
   "skaters": {
-    "asOf": "2026-12-06T17:55:28.309726+00:00",
+    "asOf": "2026-12-07T00:17:03.081926+00:00",
     "players": [
       {
         "id": "8484153",
@@ -3238,6 +3238,12 @@
         "position": "D"
       },
       {
+        "id": "8482762",
+        "name": "Simon Edvinsson",
+        "team": "DET",
+        "position": "D"
+      },
+      {
         "id": "8477971",
         "name": "Andreas Englund",
         "team": "DET",
@@ -4434,6 +4440,12 @@
       {
         "id": "8483669",
         "name": "Adam Sykora",
+        "team": "NYR",
+        "position": "F"
+      },
+      {
+        "id": "8475765",
+        "name": "Vladimir Tarasenko",
         "team": "NYR",
         "position": "F"
       },
@@ -6280,12 +6292,6 @@
         "position": "D"
       },
       {
-        "id": "8480950",
-        "name": "Ilya Lyubushkin",
-        "team": "WPG",
-        "position": "D"
-      },
-      {
         "id": "8477504",
         "name": "Josh Morrissey",
         "team": "WPG",
@@ -6316,12 +6322,6 @@
         "position": "D"
       },
       {
-        "id": "8475765",
-        "name": "Vladimir Tarasenko",
-        "team": "NYR",
-        "position": "F"
-      },
-      {
         "id": "8483512",
         "name": "Matt Savoie",
         "team": "EDM",
@@ -6344,12 +6344,6 @@
         "name": "Connor Zary",
         "team": "CGY",
         "position": "F"
-      },
-      {
-        "id": "8482762",
-        "name": "Simon Edvinsson",
-        "team": "DET",
-        "position": "D"
       },
       {
         "id": "8484223",
@@ -6494,6 +6488,12 @@
         "name": "Alexander Holtz",
         "team": "VGK",
         "position": "F"
+      },
+      {
+        "id": "8480950",
+        "name": "Ilya Lyubushkin",
+        "team": "WPG",
+        "position": "D"
       },
       {
         "id": "8475760",
@@ -7708,10 +7708,10 @@
         "position": "D"
       }
     ],
-    "tradesAsOf": "2026-12-06"
+    "tradesAsOf": "2026-12-07"
   },
   "goalies": {
-    "asOf": "2026-12-06T17:55:28.309726+00:00",
+    "asOf": "2026-12-07T00:17:03.081926+00:00",
     "goalies": [
       {
         "id": "8476316",
@@ -8219,7 +8219,6 @@
         "team": "OTT"
       }
     ],
-    "tradesAsOf": "2026-12-06"
-  },
-  "tradeCheckedAt": "2026-12-07T00:16:51.822607+00:00"
+    "tradesAsOf": "2026-12-07"
+  }
 }
