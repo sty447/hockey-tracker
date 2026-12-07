@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T08:29:57.017067+00:00",
+  "asOf": "2026-12-07T22:55:49.363401+00:00",
   "players": [
     {
       "id": "8484153",
@@ -46,12 +46,6 @@
     {
       "id": "8482408",
       "name": "Jeff Malott",
-      "team": "ANA",
-      "position": "F"
-    },
-    {
-      "id": "8485400",
-      "name": "Roger McQueen",
       "team": "ANA",
       "position": "F"
     },
@@ -122,12 +116,6 @@
       "position": "D"
     },
     {
-      "id": "8484262",
-      "name": "Travis Mitchell",
-      "team": "ANA",
-      "position": "D"
-    },
-    {
       "id": "8482178",
       "name": "Ian Moore",
       "team": "ANA",
@@ -148,6 +136,12 @@
     {
       "id": "8485395",
       "name": "James Hagens",
+      "team": "BOS",
+      "position": "F"
+    },
+    {
+      "id": "8483930",
+      "name": "Ivan Ivan",
       "team": "BOS",
       "position": "F"
     },
@@ -506,6 +500,12 @@
       "position": "D"
     },
     {
+      "id": "8477971",
+      "name": "Andreas Englund",
+      "team": "CGY",
+      "position": "D"
+    },
+    {
       "id": "8477810",
       "name": "Joel Hanley",
       "team": "CGY",
@@ -802,6 +802,12 @@
     {
       "id": "8484783",
       "name": "Artyom Levshunov",
+      "team": "CHI",
+      "position": "D"
+    },
+    {
+      "id": "8482067",
+      "name": "Connor Mackey",
       "team": "CHI",
       "position": "D"
     },
@@ -1324,12 +1330,6 @@
     {
       "id": "8482762",
       "name": "Simon Edvinsson",
-      "team": "DET",
-      "position": "D"
-    },
-    {
-      "id": "8477971",
-      "name": "Andreas Englund",
       "team": "DET",
       "position": "D"
     },
@@ -2248,6 +2248,12 @@
     {
       "id": "8478542",
       "name": "Evan Rodrigues",
+      "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8479362",
+      "name": "Riley Tufte",
       "team": "NJD",
       "position": "F"
     },
@@ -3302,12 +3308,6 @@
       "position": "F"
     },
     {
-      "id": "8484164",
-      "name": "Dalibor Dvorsky",
-      "team": "STL",
-      "position": "F"
-    },
-    {
       "id": "8482077",
       "name": "Dylan Holloway",
       "team": "STL",
@@ -3398,12 +3398,6 @@
       "position": "D"
     },
     {
-      "id": "8484790",
-      "name": "Adam Jiricek",
-      "team": "STL",
-      "position": "D"
-    },
-    {
       "id": "8482733",
       "name": "Logan Mailloux",
       "team": "STL",
@@ -3416,10 +3410,22 @@
       "position": "D"
     },
     {
+      "id": "8480157",
+      "name": "Calle Rosen",
+      "team": "STL",
+      "position": "D"
+    },
+    {
       "id": "8481006",
       "name": "Tyler Tucker",
       "team": "STL",
       "position": "D"
+    },
+    {
+      "id": "8484310",
+      "name": "Tristan Allard",
+      "team": "TBL",
+      "position": "F"
     },
     {
       "id": "8478519",
@@ -3632,12 +3638,6 @@
       "position": "F"
     },
     {
-      "id": "8482691",
-      "name": "Aatu Räty",
-      "team": "TOR",
-      "position": "F"
-    },
-    {
       "id": "8478458",
       "name": "Jack Roslovic",
       "team": "TOR",
@@ -3676,6 +3676,12 @@
     {
       "id": "8476931",
       "name": "Jake McCabe",
+      "team": "TOR",
+      "position": "D"
+    },
+    {
+      "id": "8484287",
+      "name": "Cole McWard",
       "team": "TOR",
       "position": "D"
     },
@@ -3880,6 +3886,12 @@
     {
       "id": "8480078",
       "name": "Filip Chytil",
+      "team": "VAN",
+      "position": "F"
+    },
+    {
+      "id": "8485385",
+      "name": "Braeden Cootes",
       "team": "VAN",
       "position": "F"
     },
@@ -4436,6 +4448,12 @@
       "position": "D"
     },
     {
+      "id": "8484164",
+      "name": "Dalibor Dvorsky",
+      "team": "STL",
+      "position": "F"
+    },
+    {
       "id": "8477839",
       "name": "Conor Sheary",
       "team": "BUF",
@@ -4499,6 +4517,12 @@
       "id": "8484185",
       "name": "Nick Lardis",
       "team": "CHI",
+      "position": "F"
+    },
+    {
+      "id": "8482691",
+      "name": "Aatu Räty",
+      "team": "TOR",
       "position": "F"
     },
     {
@@ -5036,12 +5060,6 @@
       "position": "D"
     },
     {
-      "id": "8483930",
-      "name": "Ivan Ivan",
-      "team": "BOS",
-      "position": "F"
-    },
-    {
       "id": "8483728",
       "name": "Jared Davidson",
       "team": "MTL",
@@ -5126,12 +5144,6 @@
       "position": "F"
     },
     {
-      "id": "8479362",
-      "name": "Riley Tufte",
-      "team": "NJD",
-      "position": "F"
-    },
-    {
       "id": "8477435",
       "name": "Ryan Graves",
       "team": "PIT",
@@ -5141,6 +5153,12 @@
       "id": "8477463",
       "name": "Steven Santini",
       "team": "TBL",
+      "position": "D"
+    },
+    {
+      "id": "8484262",
+      "name": "Travis Mitchell",
+      "team": "ANA",
       "position": "D"
     },
     {
@@ -5174,12 +5192,6 @@
       "position": "F"
     },
     {
-      "id": "8485385",
-      "name": "Braeden Cootes",
-      "team": "VAN",
-      "position": "F"
-    },
-    {
       "id": "8482132",
       "name": "Brett Berard",
       "team": "MTL",
@@ -5195,18 +5207,6 @@
       "id": "8482781",
       "name": "Carson Lambos",
       "team": "MIN",
-      "position": "D"
-    },
-    {
-      "id": "8484287",
-      "name": "Cole McWard",
-      "team": "TOR",
-      "position": "D"
-    },
-    {
-      "id": "8482067",
-      "name": "Connor Mackey",
-      "team": "CHI",
       "position": "D"
     },
     {
@@ -5540,6 +5540,18 @@
       "position": "F"
     },
     {
+      "id": "8485400",
+      "name": "Roger McQueen",
+      "team": "ANA",
+      "position": "F"
+    },
+    {
+      "id": "8484790",
+      "name": "Adam Jiricek",
+      "team": "STL",
+      "position": "D"
+    },
+    {
       "id": "8482213",
       "name": "Riley Duran",
       "team": "BOS",
@@ -5573,12 +5585,6 @@
       "id": "8482922",
       "name": "Kirill Kirsanov",
       "team": "LAK",
-      "position": "D"
-    },
-    {
-      "id": "8480157",
-      "name": "Calle Rosen",
-      "team": "STL",
       "position": "D"
     },
     {

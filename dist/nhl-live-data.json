@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-07T08:29:57.017067+00:00",
+  "asOf": "2026-12-07T22:55:49.363401+00:00",
   "trades": {
     "asOf": "2026-12-07",
-    "checkedAt": "2026-12-07T22:55:37.094954+00:00",
+    "checkedAt": "2026-12-07T22:55:49.363401+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -587,7 +587,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-07T08:29:57.017067+00:00",
+    "asOf": "2026-12-07T22:55:49.363401+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -599,7 +599,6 @@
           "8478421",
           "8473986",
           "8482408",
-          "8485400",
           "8481754",
           "8480068",
           "8484762",
@@ -607,6 +606,7 @@
           "8478366",
           "8485512",
           "8483444",
+          "8485400",
           "8484201",
           "8486052",
           "8482081",
@@ -620,24 +620,25 @@
           "8481605",
           "8483482",
           "8483490",
-          "8484262",
           "8482178",
           "8484859",
           "8475324",
+          "8484262",
           "8483521",
           "8481461",
           "8480808"
         ],
         "goalies": [
-          "8476316",
           "8480843",
-          "8478024"
+          "8478024",
+          "8476316"
         ]
       },
       "BOS": {
         "forwards": [
           "8479987",
           "8485395",
+          "8483930",
           "8479661",
           "8480355",
           "8482177",
@@ -654,7 +655,6 @@
           "8482117",
           "8476867",
           "8483531",
-          "8483930",
           "8482213"
         ],
         "defensemen": [
@@ -743,6 +743,7 @@
         ],
         "defensemen": [
           "8480860",
+          "8477971",
           "8477810",
           "8482165",
           "8478136",
@@ -829,9 +830,9 @@
           "8482176",
           "8483466",
           "8484783",
+          "8482067",
           "8483506",
-          "8481568",
-          "8482067"
+          "8481568"
         ],
         "goalies": [
           "8482123",
@@ -983,7 +984,6 @@
         "defensemen": [
           "8475279",
           "8482762",
-          "8477971",
           "8475753",
           "8481607",
           "8483679",
@@ -1584,7 +1584,6 @@
           "8481013",
           "8477402",
           "8479346",
-          "8484164",
           "8482077",
           "8477527",
           "8483463",
@@ -1596,6 +1595,7 @@
           "8480459",
           "8480023",
           "8480281",
+          "8484164",
           "8476897",
           "8477573",
           "8482090",
@@ -1607,12 +1607,12 @@
           "8481598",
           "8478443",
           "8475764",
-          "8484790",
           "8482733",
           "8476892",
+          "8480157",
           "8481006",
           "8484188",
-          "8480157",
+          "8484790",
           "8484151"
         ],
         "goalies": [
@@ -1622,6 +1622,7 @@
       },
       "TBL": {
         "forwards": [
+          "8484310",
           "8478519",
           "8483447",
           "8476878",
@@ -1675,12 +1676,12 @@
           "8486067",
           "8477939",
           "8477426",
-          "8482691",
           "8478458",
           "8476925",
           "8475166",
           "8477425",
           "8477503",
+          "8482691",
           "8480870",
           "8482153",
           "8485467",
@@ -1692,6 +1693,7 @@
           "8483565",
           "8475171",
           "8476931",
+          "8484287",
           "8477541",
           "8478178",
           "8476853",
@@ -1699,7 +1701,6 @@
           "8479442",
           "8475690",
           "8479026",
-          "8484287",
           "8482174"
         ],
         "goalies": [
@@ -1753,6 +1754,7 @@
           "8483395",
           "8478444",
           "8480078",
+          "8485385",
           "8481032",
           "8478498",
           "8475848",
@@ -1766,8 +1768,7 @@
           "8481133",
           "8482079",
           "8481163",
-          "8476907",
-          "8485385"
+          "8476907"
         ],
         "defensemen": [
           "8478465",
@@ -1915,7 +1916,7 @@
     "tradesAsOf": "2026-12-07"
   },
   "skaters": {
-    "asOf": "2026-12-07T08:29:57.017067+00:00",
+    "asOf": "2026-12-07T22:55:49.363401+00:00",
     "players": [
       {
         "id": "8484153",
@@ -1962,12 +1963,6 @@
       {
         "id": "8482408",
         "name": "Jeff Malott",
-        "team": "ANA",
-        "position": "F"
-      },
-      {
-        "id": "8485400",
-        "name": "Roger McQueen",
         "team": "ANA",
         "position": "F"
       },
@@ -2038,12 +2033,6 @@
         "position": "D"
       },
       {
-        "id": "8484262",
-        "name": "Travis Mitchell",
-        "team": "ANA",
-        "position": "D"
-      },
-      {
         "id": "8482178",
         "name": "Ian Moore",
         "team": "ANA",
@@ -2064,6 +2053,12 @@
       {
         "id": "8485395",
         "name": "James Hagens",
+        "team": "BOS",
+        "position": "F"
+      },
+      {
+        "id": "8483930",
+        "name": "Ivan Ivan",
         "team": "BOS",
         "position": "F"
       },
@@ -2422,6 +2417,12 @@
         "position": "D"
       },
       {
+        "id": "8477971",
+        "name": "Andreas Englund",
+        "team": "CGY",
+        "position": "D"
+      },
+      {
         "id": "8477810",
         "name": "Joel Hanley",
         "team": "CGY",
@@ -2718,6 +2719,12 @@
       {
         "id": "8484783",
         "name": "Artyom Levshunov",
+        "team": "CHI",
+        "position": "D"
+      },
+      {
+        "id": "8482067",
+        "name": "Connor Mackey",
         "team": "CHI",
         "position": "D"
       },
@@ -3240,12 +3247,6 @@
       {
         "id": "8482762",
         "name": "Simon Edvinsson",
-        "team": "DET",
-        "position": "D"
-      },
-      {
-        "id": "8477971",
-        "name": "Andreas Englund",
         "team": "DET",
         "position": "D"
       },
@@ -4164,6 +4165,12 @@
       {
         "id": "8478542",
         "name": "Evan Rodrigues",
+        "team": "NJD",
+        "position": "F"
+      },
+      {
+        "id": "8479362",
+        "name": "Riley Tufte",
         "team": "NJD",
         "position": "F"
       },
@@ -5218,12 +5225,6 @@
         "position": "F"
       },
       {
-        "id": "8484164",
-        "name": "Dalibor Dvorsky",
-        "team": "STL",
-        "position": "F"
-      },
-      {
         "id": "8482077",
         "name": "Dylan Holloway",
         "team": "STL",
@@ -5314,12 +5315,6 @@
         "position": "D"
       },
       {
-        "id": "8484790",
-        "name": "Adam Jiricek",
-        "team": "STL",
-        "position": "D"
-      },
-      {
         "id": "8482733",
         "name": "Logan Mailloux",
         "team": "STL",
@@ -5332,10 +5327,22 @@
         "position": "D"
       },
       {
+        "id": "8480157",
+        "name": "Calle Rosen",
+        "team": "STL",
+        "position": "D"
+      },
+      {
         "id": "8481006",
         "name": "Tyler Tucker",
         "team": "STL",
         "position": "D"
+      },
+      {
+        "id": "8484310",
+        "name": "Tristan Allard",
+        "team": "TBL",
+        "position": "F"
       },
       {
         "id": "8478519",
@@ -5548,12 +5555,6 @@
         "position": "F"
       },
       {
-        "id": "8482691",
-        "name": "Aatu R\u00e4ty",
-        "team": "TOR",
-        "position": "F"
-      },
-      {
         "id": "8478458",
         "name": "Jack Roslovic",
         "team": "TOR",
@@ -5592,6 +5593,12 @@
       {
         "id": "8476931",
         "name": "Jake McCabe",
+        "team": "TOR",
+        "position": "D"
+      },
+      {
+        "id": "8484287",
+        "name": "Cole McWard",
         "team": "TOR",
         "position": "D"
       },
@@ -5796,6 +5803,12 @@
       {
         "id": "8480078",
         "name": "Filip Chytil",
+        "team": "VAN",
+        "position": "F"
+      },
+      {
+        "id": "8485385",
+        "name": "Braeden Cootes",
         "team": "VAN",
         "position": "F"
       },
@@ -6352,6 +6365,12 @@
         "position": "D"
       },
       {
+        "id": "8484164",
+        "name": "Dalibor Dvorsky",
+        "team": "STL",
+        "position": "F"
+      },
+      {
         "id": "8477839",
         "name": "Conor Sheary",
         "team": "BUF",
@@ -6415,6 +6434,12 @@
         "id": "8484185",
         "name": "Nick Lardis",
         "team": "CHI",
+        "position": "F"
+      },
+      {
+        "id": "8482691",
+        "name": "Aatu R\u00e4ty",
+        "team": "TOR",
         "position": "F"
       },
       {
@@ -6952,12 +6977,6 @@
         "position": "D"
       },
       {
-        "id": "8483930",
-        "name": "Ivan Ivan",
-        "team": "BOS",
-        "position": "F"
-      },
-      {
         "id": "8483728",
         "name": "Jared Davidson",
         "team": "MTL",
@@ -7042,12 +7061,6 @@
         "position": "F"
       },
       {
-        "id": "8479362",
-        "name": "Riley Tufte",
-        "team": "NJD",
-        "position": "F"
-      },
-      {
         "id": "8477435",
         "name": "Ryan Graves",
         "team": "PIT",
@@ -7057,6 +7070,12 @@
         "id": "8477463",
         "name": "Steven Santini",
         "team": "TBL",
+        "position": "D"
+      },
+      {
+        "id": "8484262",
+        "name": "Travis Mitchell",
+        "team": "ANA",
         "position": "D"
       },
       {
@@ -7090,12 +7109,6 @@
         "position": "F"
       },
       {
-        "id": "8485385",
-        "name": "Braeden Cootes",
-        "team": "VAN",
-        "position": "F"
-      },
-      {
         "id": "8482132",
         "name": "Brett Berard",
         "team": "MTL",
@@ -7111,18 +7124,6 @@
         "id": "8482781",
         "name": "Carson Lambos",
         "team": "MIN",
-        "position": "D"
-      },
-      {
-        "id": "8484287",
-        "name": "Cole McWard",
-        "team": "TOR",
-        "position": "D"
-      },
-      {
-        "id": "8482067",
-        "name": "Connor Mackey",
-        "team": "CHI",
         "position": "D"
       },
       {
@@ -7456,6 +7457,18 @@
         "position": "F"
       },
       {
+        "id": "8485400",
+        "name": "Roger McQueen",
+        "team": "ANA",
+        "position": "F"
+      },
+      {
+        "id": "8484790",
+        "name": "Adam Jiricek",
+        "team": "STL",
+        "position": "D"
+      },
+      {
         "id": "8482213",
         "name": "Riley Duran",
         "team": "BOS",
@@ -7489,12 +7502,6 @@
         "id": "8482922",
         "name": "Kirill Kirsanov",
         "team": "LAK",
-        "position": "D"
-      },
-      {
-        "id": "8480157",
-        "name": "Calle Rosen",
-        "team": "STL",
         "position": "D"
       },
       {
@@ -7711,13 +7718,8 @@
     "tradesAsOf": "2026-12-07"
   },
   "goalies": {
-    "asOf": "2026-12-07T08:29:57.017067+00:00",
+    "asOf": "2026-12-07T22:55:49.363401+00:00",
     "goalies": [
-      {
-        "id": "8476316",
-        "name": "Laurent Brossoit",
-        "team": "ANA"
-      },
       {
         "id": "8480843",
         "name": "Lukas Dostal",
@@ -8124,6 +8126,11 @@
         "team": "TBL"
       },
       {
+        "id": "8476316",
+        "name": "Laurent Brossoit",
+        "team": "ANA"
+      },
+      {
         "id": "8484910",
         "name": "Victor Ostman",
         "team": "SEA"
@@ -8220,6 +8227,5 @@
       }
     ],
     "tradesAsOf": "2026-12-07"
-  },
-  "tradeCheckedAt": "2026-12-07T22:55:37.094954+00:00"
+  }
 }

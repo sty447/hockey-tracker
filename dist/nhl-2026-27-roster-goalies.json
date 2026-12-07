@@ -1,11 +1,6 @@
 {
-  "asOf": "2026-12-07T08:29:57.017067+00:00",
+  "asOf": "2026-12-07T22:55:49.363401+00:00",
   "goalies": [
-    {
-      "id": "8476316",
-      "name": "Laurent Brossoit",
-      "team": "ANA"
-    },
     {
       "id": "8480843",
       "name": "Lukas Dostal",
@@ -410,6 +405,11 @@
       "id": "8481544",
       "name": "Mads Sogaard",
       "team": "TBL"
+    },
+    {
+      "id": "8476316",
+      "name": "Laurent Brossoit",
+      "team": "ANA"
     },
     {
       "id": "8484910",
