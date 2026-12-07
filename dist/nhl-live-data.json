@@ -2,7 +2,7 @@
   "asOf": "2026-12-07T00:17:03.081926+00:00",
   "trades": {
     "asOf": "2026-12-07",
-    "checkedAt": "2026-12-07T00:17:03.081926+00:00",
+    "checkedAt": "2026-12-07T02:35:47.659378+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -8220,5 +8220,6 @@
       }
     ],
     "tradesAsOf": "2026-12-07"
-  }
+  },
+  "tradeCheckedAt": "2026-12-07T02:35:47.659378+00:00"
 }
