@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T08:15:15.826432+00:00",
+  "asOf": "2026-12-08T20:30:27.780395+00:00",
   "players": [
     {
       "id": "8484153",
@@ -1808,6 +1808,12 @@
       "position": "F"
     },
     {
+      "id": "8479580",
+      "name": "Dylan Gambrell",
+      "team": "MIN",
+      "position": "F"
+    },
+    {
       "id": "8477451",
       "name": "Ryan Hartman",
       "team": "MIN",
@@ -2384,12 +2390,6 @@
       "position": "F"
     },
     {
-      "id": "8484221",
-      "name": "Calum Ritchie",
-      "team": "NYI",
-      "position": "F"
-    },
-    {
       "id": "8475170",
       "name": "Brayden Schenn",
       "team": "NYI",
@@ -2540,6 +2540,12 @@
       "position": "F"
     },
     {
+      "id": "8484236",
+      "name": "Carey Terrance",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
       "id": "8480009",
       "name": "Eeli Tolvanen",
       "team": "NYR",
@@ -2550,18 +2556,6 @@
       "name": "Joseph Veleno",
       "team": "NYR",
       "position": "F"
-    },
-    {
-      "id": "8476459",
-      "name": "Mika Zibanejad",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
-      "id": "8481743",
-      "name": "Marc Del Gaizo",
-      "team": "NYR",
-      "position": "D"
     },
     {
       "id": "8480434",
@@ -2728,6 +2722,12 @@
     {
       "id": "8481606",
       "name": "Jordan Spence",
+      "team": "OTT",
+      "position": "D"
+    },
+    {
+      "id": "8484759",
+      "name": "Carter Yakemchuk",
       "team": "OTT",
       "position": "D"
     },
@@ -3422,12 +3422,6 @@
       "position": "D"
     },
     {
-      "id": "8484310",
-      "name": "Tristan Allard",
-      "team": "TBL",
-      "position": "F"
-    },
-    {
       "id": "8478519",
       "name": "Anthony Cirelli",
       "team": "TBL",
@@ -3596,6 +3590,12 @@
       "position": "F"
     },
     {
+      "id": "8485467",
+      "name": "Luke Haymes",
+      "team": "TOR",
+      "position": "F"
+    },
+    {
       "id": "8478057",
       "name": "Dakota Joshua",
       "team": "TOR",
@@ -3664,6 +3664,12 @@
     {
       "id": "8483565",
       "name": "Nick Blankenburg",
+      "team": "TOR",
+      "position": "D"
+    },
+    {
+      "id": "8484464",
+      "name": "Noah Chadwick",
       "team": "TOR",
       "position": "D"
     },
@@ -4418,6 +4424,12 @@
       "position": "D"
     },
     {
+      "id": "8476459",
+      "name": "Mika Zibanejad",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
       "id": "8483512",
       "name": "Matt Savoie",
       "team": "EDM",
@@ -4427,6 +4439,12 @@
       "id": "8477503",
       "name": "Max Domi",
       "team": "TOR",
+      "position": "F"
+    },
+    {
+      "id": "8484221",
+      "name": "Calum Ritchie",
+      "team": "NYI",
       "position": "F"
     },
     {
@@ -4880,12 +4898,6 @@
       "position": "F"
     },
     {
-      "id": "8484759",
-      "name": "Carter Yakemchuk",
-      "team": "OTT",
-      "position": "D"
-    },
-    {
       "id": "8484428",
       "name": "Charles Alexis Legault",
       "team": "CAR",
@@ -5094,12 +5106,6 @@
       "name": "Ludvig Jansson",
       "team": "FLA",
       "position": "D"
-    },
-    {
-      "id": "8485467",
-      "name": "Luke Haymes",
-      "team": "TOR",
-      "position": "F"
     },
     {
       "id": "8479644",
@@ -5537,6 +5543,18 @@
       "id": "8483841",
       "name": "Xavier Parent",
       "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8481743",
+      "name": "Marc Del Gaizo",
+      "team": "NYR",
+      "position": "D"
+    },
+    {
+      "id": "8484310",
+      "name": "Tristan Allard",
+      "team": "TBL",
       "position": "F"
     },
     {

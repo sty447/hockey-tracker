@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-08T08:15:15.826432+00:00",
+  "asOf": "2026-12-08T20:30:27.780395+00:00",
   "trades": {
     "asOf": "2026-12-08",
-    "checkedAt": "2026-12-08T20:30:14.770435+00:00",
+    "checkedAt": "2026-12-08T20:30:27.780395+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -587,7 +587,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-08T08:15:15.826432+00:00",
+    "asOf": "2026-12-08T20:30:27.780395+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -1133,6 +1133,7 @@
           "8478493",
           "8475220",
           "8473422",
+          "8479580",
           "8477451",
           "8478864",
           "8477446",
@@ -1298,8 +1299,8 @@
           "8476419",
           "8476292",
           "8475151",
-          "8484221",
           "8475170",
+          "8484221",
           "8481237",
           "8479644",
           "8480853"
@@ -1341,6 +1342,7 @@
           "8484136",
           "8483669",
           "8475765",
+          "8484236",
           "8480009",
           "8480813",
           "8476459",
@@ -1350,7 +1352,6 @@
           "8484786"
         ],
         "defensemen": [
-          "8481743",
           "8480434",
           "8479323",
           "8478882",
@@ -1362,7 +1363,8 @@
           "8480001",
           "8482861",
           "8479395",
-          "8484169"
+          "8484169",
+          "8481743"
         ],
         "goalies": [
           "8482193",
@@ -1399,8 +1401,8 @@
           "8484321",
           "8482105",
           "8481606",
-          "8482245",
           "8484759",
+          "8482245",
           "8483435"
         ],
         "goalies": [
@@ -1622,7 +1624,6 @@
       },
       "TBL": {
         "forwards": [
-          "8484310",
           "8478519",
           "8483447",
           "8476878",
@@ -1642,6 +1643,7 @@
           "8479705",
           "8478424",
           "8482663",
+          "8484310",
           "8481720"
         ],
         "defensemen": [
@@ -1669,6 +1671,7 @@
           "8476927",
           "8484158",
           "8479520",
+          "8485467",
           "8478057",
           "8479772",
           "8480893",
@@ -1684,13 +1687,13 @@
           "8482691",
           "8480870",
           "8482153",
-          "8485467",
           "8479543",
           "8482525",
           "8479968"
         ],
         "defensemen": [
           "8483565",
+          "8484464",
           "8475171",
           "8476931",
           "8484287",
@@ -1916,7 +1919,7 @@
     "tradesAsOf": "2026-12-08"
   },
   "skaters": {
-    "asOf": "2026-12-08T08:15:15.826432+00:00",
+    "asOf": "2026-12-08T20:30:27.780395+00:00",
     "players": [
       {
         "id": "8484153",
@@ -3725,6 +3728,12 @@
         "position": "F"
       },
       {
+        "id": "8479580",
+        "name": "Dylan Gambrell",
+        "team": "MIN",
+        "position": "F"
+      },
+      {
         "id": "8477451",
         "name": "Ryan Hartman",
         "team": "MIN",
@@ -4301,12 +4310,6 @@
         "position": "F"
       },
       {
-        "id": "8484221",
-        "name": "Calum Ritchie",
-        "team": "NYI",
-        "position": "F"
-      },
-      {
         "id": "8475170",
         "name": "Brayden Schenn",
         "team": "NYI",
@@ -4457,6 +4460,12 @@
         "position": "F"
       },
       {
+        "id": "8484236",
+        "name": "Carey Terrance",
+        "team": "NYR",
+        "position": "F"
+      },
+      {
         "id": "8480009",
         "name": "Eeli Tolvanen",
         "team": "NYR",
@@ -4467,18 +4476,6 @@
         "name": "Joseph Veleno",
         "team": "NYR",
         "position": "F"
-      },
-      {
-        "id": "8476459",
-        "name": "Mika Zibanejad",
-        "team": "NYR",
-        "position": "F"
-      },
-      {
-        "id": "8481743",
-        "name": "Marc Del Gaizo",
-        "team": "NYR",
-        "position": "D"
       },
       {
         "id": "8480434",
@@ -4645,6 +4642,12 @@
       {
         "id": "8481606",
         "name": "Jordan Spence",
+        "team": "OTT",
+        "position": "D"
+      },
+      {
+        "id": "8484759",
+        "name": "Carter Yakemchuk",
         "team": "OTT",
         "position": "D"
       },
@@ -5339,12 +5342,6 @@
         "position": "D"
       },
       {
-        "id": "8484310",
-        "name": "Tristan Allard",
-        "team": "TBL",
-        "position": "F"
-      },
-      {
         "id": "8478519",
         "name": "Anthony Cirelli",
         "team": "TBL",
@@ -5513,6 +5510,12 @@
         "position": "F"
       },
       {
+        "id": "8485467",
+        "name": "Luke Haymes",
+        "team": "TOR",
+        "position": "F"
+      },
+      {
         "id": "8478057",
         "name": "Dakota Joshua",
         "team": "TOR",
@@ -5581,6 +5584,12 @@
       {
         "id": "8483565",
         "name": "Nick Blankenburg",
+        "team": "TOR",
+        "position": "D"
+      },
+      {
+        "id": "8484464",
+        "name": "Noah Chadwick",
         "team": "TOR",
         "position": "D"
       },
@@ -6335,6 +6344,12 @@
         "position": "D"
       },
       {
+        "id": "8476459",
+        "name": "Mika Zibanejad",
+        "team": "NYR",
+        "position": "F"
+      },
+      {
         "id": "8483512",
         "name": "Matt Savoie",
         "team": "EDM",
@@ -6344,6 +6359,12 @@
         "id": "8477503",
         "name": "Max Domi",
         "team": "TOR",
+        "position": "F"
+      },
+      {
+        "id": "8484221",
+        "name": "Calum Ritchie",
+        "team": "NYI",
         "position": "F"
       },
       {
@@ -6797,12 +6818,6 @@
         "position": "F"
       },
       {
-        "id": "8484759",
-        "name": "Carter Yakemchuk",
-        "team": "OTT",
-        "position": "D"
-      },
-      {
         "id": "8484428",
         "name": "Charles Alexis Legault",
         "team": "CAR",
@@ -7011,12 +7026,6 @@
         "name": "Ludvig Jansson",
         "team": "FLA",
         "position": "D"
-      },
-      {
-        "id": "8485467",
-        "name": "Luke Haymes",
-        "team": "TOR",
-        "position": "F"
       },
       {
         "id": "8479644",
@@ -7457,6 +7466,18 @@
         "position": "F"
       },
       {
+        "id": "8481743",
+        "name": "Marc Del Gaizo",
+        "team": "NYR",
+        "position": "D"
+      },
+      {
+        "id": "8484310",
+        "name": "Tristan Allard",
+        "team": "TBL",
+        "position": "F"
+      },
+      {
         "id": "8485400",
         "name": "Roger McQueen",
         "team": "ANA",
@@ -7718,7 +7739,7 @@
     "tradesAsOf": "2026-12-08"
   },
   "goalies": {
-    "asOf": "2026-12-08T08:15:15.826432+00:00",
+    "asOf": "2026-12-08T20:30:27.780395+00:00",
     "goalies": [
       {
         "id": "8480843",
@@ -8227,6 +8248,5 @@
       }
     ],
     "tradesAsOf": "2026-12-08"
-  },
-  "tradeCheckedAt": "2026-12-08T20:30:14.770435+00:00"
+  }
 }
