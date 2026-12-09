@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T05:51:02.503264+00:00",
+  "asOf": "2026-12-09T21:06:51.459750+00:00",
   "players": [
     {
       "id": "8484153",
@@ -824,12 +824,6 @@
       "position": "D"
     },
     {
-      "id": "8481550",
-      "name": "Adam Beckman",
-      "team": "COL",
-      "position": "F"
-    },
-    {
       "id": "8486171",
       "name": "T.J. Hughes",
       "team": "COL",
@@ -868,12 +862,6 @@
     {
       "id": "8477492",
       "name": "Nathan MacKinnon",
-      "team": "COL",
-      "position": "F"
-    },
-    {
-      "id": "8482953",
-      "name": "Taylor Makar",
       "team": "COL",
       "position": "F"
     },
@@ -1400,12 +1388,6 @@
       "position": "F"
     },
     {
-      "id": "8483455",
-      "name": "Isaac Howard",
-      "team": "EDM",
-      "position": "F"
-    },
-    {
       "id": "8475786",
       "name": "Zach Hyman",
       "team": "EDM",
@@ -1822,12 +1804,6 @@
     {
       "id": "8477446",
       "name": "Michael McCarron",
-      "team": "MIN",
-      "position": "F"
-    },
-    {
-      "id": "8475752",
-      "name": "Tyler Pitlick",
       "team": "MIN",
       "position": "F"
     },
@@ -2252,6 +2228,12 @@
       "position": "F"
     },
     {
+      "id": "8484834",
+      "name": "Ben Steeves",
+      "team": "NJD",
+      "position": "F"
+    },
+    {
       "id": "8479362",
       "name": "Riley Tufte",
       "team": "NJD",
@@ -2266,6 +2248,12 @@
     {
       "id": "8475455",
       "name": "Brenden Dillon",
+      "team": "NJD",
+      "position": "D"
+    },
+    {
+      "id": "8482194",
+      "name": "Ethan Edwards",
       "team": "NJD",
       "position": "D"
     },
@@ -2338,6 +2326,12 @@
     {
       "id": "8478115",
       "name": "Pierre Engvall",
+      "team": "NYI",
+      "position": "F"
+    },
+    {
+      "id": "8483441",
+      "name": "Quinn Finley",
       "team": "NYI",
       "position": "F"
     },
@@ -2560,6 +2554,12 @@
     {
       "id": "8480813",
       "name": "Joseph Veleno",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
+      "id": "8476459",
+      "name": "Mika Zibanejad",
       "team": "NYR",
       "position": "F"
     },
@@ -2902,12 +2902,6 @@
     {
       "id": "8480980",
       "name": "Connor Dewar",
-      "team": "PIT",
-      "position": "F"
-    },
-    {
-      "id": "8482993",
-      "name": "Avery Hayes",
       "team": "PIT",
       "position": "F"
     },
@@ -4424,12 +4418,6 @@
       "position": "D"
     },
     {
-      "id": "8476459",
-      "name": "Mika Zibanejad",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
       "id": "8483512",
       "name": "Matt Savoie",
       "team": "EDM",
@@ -4736,9 +4724,21 @@
       "position": "D"
     },
     {
+      "id": "8482993",
+      "name": "Avery Hayes",
+      "team": "PIT",
+      "position": "F"
+    },
+    {
       "id": "8480870",
       "name": "Bo Groulx",
       "team": "TOR",
+      "position": "F"
+    },
+    {
+      "id": "8483455",
+      "name": "Isaac Howard",
+      "team": "EDM",
       "position": "F"
     },
     {
@@ -4967,6 +4967,12 @@
       "id": "8478043",
       "name": "Sam Lafferty",
       "team": "FLA",
+      "position": "F"
+    },
+    {
+      "id": "8475752",
+      "name": "Tyler Pitlick",
+      "team": "MIN",
       "position": "F"
     },
     {
@@ -5474,6 +5480,12 @@
       "position": "F"
     },
     {
+      "id": "8482953",
+      "name": "Taylor Makar",
+      "team": "COL",
+      "position": "F"
+    },
+    {
       "id": "8482873",
       "name": "Topias Vilen",
       "team": "NJD",
@@ -5537,6 +5549,12 @@
       "id": "8483841",
       "name": "Xavier Parent",
       "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8481550",
+      "name": "Adam Beckman",
+      "team": "COL",
       "position": "F"
     },
     {
