@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-08T20:30:27.780395+00:00",
+  "asOf": "2026-12-09T05:51:02.503264+00:00",
   "trades": {
     "asOf": "2026-12-09",
-    "checkedAt": "2026-12-09T05:50:49.338713+00:00",
+    "checkedAt": "2026-12-09T05:51:02.503264+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -587,7 +587,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-08T20:30:27.780395+00:00",
+    "asOf": "2026-12-09T05:51:02.503264+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -1055,11 +1055,11 @@
           "8480185",
           "8473419",
           "8477933",
-          "8481655",
           "8480801",
           "8479314",
           "8477409",
           "8483771",
+          "8481655",
           "8481556",
           "8479414",
           "8478043",
@@ -1328,9 +1328,11 @@
       "NYR": {
         "forwards": [
           "8477416",
+          "8477320",
           "8482877",
           "8482157",
           "8481604",
+          "8475413",
           "8478446",
           "8481789",
           "8483690",
@@ -1347,8 +1349,6 @@
           "8480813",
           "8476459",
           "8481704",
-          "8477320",
-          "8475413",
           "8484786"
         ],
         "defensemen": [
@@ -1552,11 +1552,11 @@
           "8482259",
           "8482874",
           "8483570",
-          "8483497",
           "8482713",
           "8476905",
           "8482751",
           "8484241",
+          "8483497",
           "8484168",
           "8477401",
           "8485383",
@@ -1916,10 +1916,10 @@
         ]
       }
     },
-    "tradesAsOf": "2026-12-08"
+    "tradesAsOf": "2026-12-09"
   },
   "skaters": {
-    "asOf": "2026-12-08T20:30:27.780395+00:00",
+    "asOf": "2026-12-09T05:51:02.503264+00:00",
     "players": [
       {
         "id": "8484153",
@@ -3494,12 +3494,6 @@
         "position": "F"
       },
       {
-        "id": "8481655",
-        "name": "Cole Schwindt",
-        "team": "FLA",
-        "position": "F"
-      },
-      {
         "id": "8480801",
         "name": "Brady Tkachuk",
         "team": "FLA",
@@ -4376,6 +4370,12 @@
         "position": "F"
       },
       {
+        "id": "8477320",
+        "name": "Anton Blidh",
+        "team": "NYR",
+        "position": "F"
+      },
+      {
         "id": "8482877",
         "name": "Jaroslav Chmelar",
         "team": "NYR",
@@ -4390,6 +4390,12 @@
       {
         "id": "8481604",
         "name": "Pavel Dorofeyev",
+        "team": "NYR",
+        "position": "F"
+      },
+      {
+        "id": "8475413",
+        "name": "Justin Dowling",
         "team": "NYR",
         "position": "F"
       },
@@ -5128,12 +5134,6 @@
       {
         "id": "8483570",
         "name": "Ben Meyers",
-        "team": "SEA",
-        "position": "F"
-      },
-      {
-        "id": "8483497",
-        "name": "Jani Nyman",
         "team": "SEA",
         "position": "F"
       },
@@ -6536,12 +6536,6 @@
         "position": "F"
       },
       {
-        "id": "8480950",
-        "name": "Ilya Lyubushkin",
-        "team": "WPG",
-        "position": "D"
-      },
-      {
         "id": "8475760",
         "name": "Nick Bjugstad",
         "team": "WPG",
@@ -6590,10 +6584,22 @@
         "position": "F"
       },
       {
+        "id": "8481655",
+        "name": "Cole Schwindt",
+        "team": "FLA",
+        "position": "F"
+      },
+      {
         "id": "8484150",
         "name": "Hunter Brzustewicz",
         "team": "CGY",
         "position": "D"
+      },
+      {
+        "id": "8483497",
+        "name": "Jani Nyman",
+        "team": "SEA",
+        "position": "F"
       },
       {
         "id": "8481556",
@@ -6905,12 +6911,6 @@
         "id": "8481065",
         "name": "Angus Crookshank",
         "team": "FLA",
-        "position": "F"
-      },
-      {
-        "id": "8477320",
-        "name": "Anton Blidh",
-        "team": "NYR",
         "position": "F"
       },
       {
@@ -7241,12 +7241,6 @@
         "id": "8482749",
         "name": "Joshua Roy",
         "team": "UTA",
-        "position": "F"
-      },
-      {
-        "id": "8475413",
-        "name": "Justin Dowling",
-        "team": "NYR",
         "position": "F"
       },
       {
@@ -7734,12 +7728,18 @@
         "name": "Jeremy Davies",
         "team": "MIN",
         "position": "D"
+      },
+      {
+        "id": "8480950",
+        "name": "Ilya Lyubushkin",
+        "team": "WPG",
+        "position": "D"
       }
     ],
-    "tradesAsOf": "2026-12-08"
+    "tradesAsOf": "2026-12-09"
   },
   "goalies": {
-    "asOf": "2026-12-08T20:30:27.780395+00:00",
+    "asOf": "2026-12-09T05:51:02.503264+00:00",
     "goalies": [
       {
         "id": "8480843",
@@ -8247,7 +8247,6 @@
         "team": "OTT"
       }
     ],
-    "tradesAsOf": "2026-12-08"
-  },
-  "tradeCheckedAt": "2026-12-09T05:50:49.338713+00:00"
+    "tradesAsOf": "2026-12-09"
+  }
 }
