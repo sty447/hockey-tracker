@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T21:06:51.459750+00:00",
+  "asOf": "2026-12-10T09:43:09.021939+00:00",
   "players": [
     {
       "id": "8484153",
@@ -76,6 +76,12 @@
     {
       "id": "8478366",
       "name": "Frank Vatrano",
+      "team": "ANA",
+      "position": "F"
+    },
+    {
+      "id": "8484238",
+      "name": "Anton Wahlberg",
       "team": "ANA",
       "position": "F"
     },
@@ -202,6 +208,12 @@
     {
       "id": "8483505",
       "name": "Matthew Poitras",
+      "team": "BOS",
+      "position": "F"
+    },
+    {
+      "id": "8482634",
+      "name": "Alex Steeves",
       "team": "BOS",
       "position": "F"
     },
@@ -2210,6 +2222,12 @@
       "position": "F"
     },
     {
+      "id": "8483397",
+      "name": "Marc McLaughlin",
+      "team": "NJD",
+      "position": "F"
+    },
+    {
       "id": "8478414",
       "name": "Timo Meier",
       "team": "NJD",
@@ -2536,12 +2554,6 @@
     {
       "id": "8475765",
       "name": "Vladimir Tarasenko",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
-      "id": "8484236",
-      "name": "Carey Terrance",
       "team": "NYR",
       "position": "F"
     },
@@ -4496,12 +4508,6 @@
       "position": "F"
     },
     {
-      "id": "8482634",
-      "name": "Alex Steeves",
-      "team": "BOS",
-      "position": "F"
-    },
-    {
       "id": "8477380",
       "name": "Jonny Brodzinski",
       "team": "WSH",
@@ -5360,12 +5366,6 @@
       "position": "F"
     },
     {
-      "id": "8483397",
-      "name": "Marc McLaughlin",
-      "team": "NJD",
-      "position": "F"
-    },
-    {
       "id": "8477419",
       "name": "Mason Geertsen",
       "team": "BUF",
@@ -5549,6 +5549,12 @@
       "id": "8483841",
       "name": "Xavier Parent",
       "team": "NJD",
+      "position": "F"
+    },
+    {
+      "id": "8484236",
+      "name": "Carey Terrance",
+      "team": "NYR",
       "position": "F"
     },
     {
@@ -5834,5 +5840,5 @@
       "position": "D"
     }
   ],
-  "tradesAsOf": "2026-12-09"
+  "tradesAsOf": "2026-12-10"
 }
