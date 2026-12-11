@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T03:33:24.935493+00:00",
+  "asOf": "2026-12-11T20:57:19.476997+00:00",
   "players": [
     {
       "id": "8484153",
@@ -326,12 +326,6 @@
       "position": "F"
     },
     {
-      "id": "8480802",
-      "name": "Ryan McLeod",
-      "team": "NYR",
-      "position": "F"
-    },
-    {
       "id": "8480064",
       "name": "Josh Norris",
       "team": "BUF",
@@ -394,6 +388,12 @@
     {
       "id": "8480807",
       "name": "Mattias Samuelsson",
+      "team": "BUF",
+      "position": "D"
+    },
+    {
+      "id": "8482073",
+      "name": "Braden Schneider",
       "team": "BUF",
       "position": "D"
     },
@@ -836,6 +836,12 @@
       "position": "F"
     },
     {
+      "id": "8484497",
+      "name": "Maros Jedlicka",
+      "team": "COL",
+      "position": "F"
+    },
+    {
       "id": "8475172",
       "name": "Nazem Kadri",
       "team": "COL",
@@ -1222,12 +1228,6 @@
     {
       "id": "8474574",
       "name": "Tyler Myers",
-      "team": "DAL",
-      "position": "D"
-    },
-    {
-      "id": "8485468",
-      "name": "Trey Taylor",
       "team": "DAL",
       "position": "D"
     },
@@ -2498,6 +2498,12 @@
       "position": "F"
     },
     {
+      "id": "8480802",
+      "name": "Ryan McLeod",
+      "team": "NYR",
+      "position": "F"
+    },
+    {
       "id": "8476468",
       "name": "J.T. Miller",
       "team": "NYR",
@@ -2558,6 +2564,12 @@
       "position": "F"
     },
     {
+      "id": "8481743",
+      "name": "Marc Del Gaizo",
+      "team": "NYR",
+      "position": "D"
+    },
+    {
       "id": "8480434",
       "name": "Sean Durzi",
       "team": "NYR",
@@ -2591,12 +2603,6 @@
       "id": "8481525",
       "name": "Matthew Robertson",
       "team": "NYR",
-      "position": "D"
-    },
-    {
-      "id": "8482073",
-      "name": "Braden Schneider",
-      "team": "BUF",
       "position": "D"
     },
     {
@@ -2818,12 +2824,6 @@
     {
       "id": "8481122",
       "name": "Simon Benoit",
-      "team": "PHI",
-      "position": "D"
-    },
-    {
-      "id": "8484148",
-      "name": "Oliver Bonk",
       "team": "PHI",
       "position": "D"
     },
@@ -4934,6 +4934,12 @@
       "position": "F"
     },
     {
+      "id": "8484148",
+      "name": "Oliver Bonk",
+      "team": "PHI",
+      "position": "D"
+    },
+    {
       "id": "8479026",
       "name": "Philippe Myers",
       "team": "TOR",
@@ -5546,6 +5552,12 @@
       "position": "F"
     },
     {
+      "id": "8485468",
+      "name": "Trey Taylor",
+      "team": "DAL",
+      "position": "D"
+    },
+    {
       "id": "8483436",
       "name": "Artem Duda",
       "team": "UTA",
@@ -5562,12 +5574,6 @@
       "name": "Adam Beckman",
       "team": "COL",
       "position": "F"
-    },
-    {
-      "id": "8481743",
-      "name": "Marc Del Gaizo",
-      "team": "NYR",
-      "position": "D"
     },
     {
       "id": "8484310",
