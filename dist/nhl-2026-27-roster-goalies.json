@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T20:57:19.476997+00:00",
+  "asOf": "2026-12-12T11:10:54.179709+00:00",
   "goalies": [
     {
       "id": "8480843",
@@ -272,11 +272,6 @@
       "team": "SEA"
     },
     {
-      "id": "8483668",
-      "name": "Nikke Kokko",
-      "team": "SEA"
-    },
-    {
       "id": "8476412",
       "name": "Jordan Binnington",
       "team": "STL"
@@ -410,6 +405,11 @@
       "id": "8476316",
       "name": "Laurent Brossoit",
       "team": "ANA"
+    },
+    {
+      "id": "8483668",
+      "name": "Nikke Kokko",
+      "team": "SEA"
     },
     {
       "id": "8484910",

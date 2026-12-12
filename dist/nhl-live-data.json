@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-11T20:57:19.476997+00:00",
+  "asOf": "2026-12-12T11:10:54.179709+00:00",
   "trades": {
     "asOf": "2026-12-12",
-    "checkedAt": "2026-12-12T11:10:47.365220+00:00",
+    "checkedAt": "2026-12-12T11:10:54.179709+00:00",
     "source": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades",
     "trades": [
       {
@@ -604,7 +604,7 @@
     ]
   },
   "rosters": {
-    "asOf": "2026-12-11T20:57:19.476997+00:00",
+    "asOf": "2026-12-12T11:10:54.179709+00:00",
     "teams": {
       "ANA": {
         "forwards": [
@@ -1619,9 +1619,9 @@
           "8480459",
           "8480023",
           "8480281",
+          "8477573",
           "8484164",
           "8476897",
-          "8477573",
           "8482090",
           "8482784",
           "8482121"
@@ -1938,10 +1938,10 @@
         ]
       }
     },
-    "tradesAsOf": "2026-12-11"
+    "tradesAsOf": "2026-12-12"
   },
   "skaters": {
-    "asOf": "2026-12-11T20:57:19.476997+00:00",
+    "asOf": "2026-12-12T11:10:54.179709+00:00",
     "players": [
       {
         "id": "8484153",
@@ -5214,12 +5214,6 @@
         "position": "D"
       },
       {
-        "id": "8482866",
-        "name": "Ville Ottavainen",
-        "team": "SEA",
-        "position": "D"
-      },
-      {
         "id": "8481013",
         "name": "Jonatan Berggren",
         "team": "STL",
@@ -5300,6 +5294,12 @@
       {
         "id": "8480281",
         "name": "Alexey Toropchenko",
+        "team": "STL",
+        "position": "F"
+      },
+      {
+        "id": "8477573",
+        "name": "Nathan Walker",
         "team": "STL",
         "position": "F"
       },
@@ -6486,12 +6486,6 @@
         "position": "F"
       },
       {
-        "id": "8477573",
-        "name": "Nathan Walker",
-        "team": "STL",
-        "position": "F"
-      },
-      {
         "id": "8482715",
         "name": "Ryan Ufko",
         "team": "NSH",
@@ -7494,6 +7488,12 @@
         "position": "F"
       },
       {
+        "id": "8482866",
+        "name": "Ville Ottavainen",
+        "team": "SEA",
+        "position": "D"
+      },
+      {
         "id": "8485468",
         "name": "Trey Taylor",
         "team": "DAL",
@@ -7788,10 +7788,10 @@
         "position": "D"
       }
     ],
-    "tradesAsOf": "2026-12-11"
+    "tradesAsOf": "2026-12-12"
   },
   "goalies": {
-    "asOf": "2026-12-11T20:57:19.476997+00:00",
+    "asOf": "2026-12-12T11:10:54.179709+00:00",
     "goalies": [
       {
         "id": "8480843",
@@ -8064,11 +8064,6 @@
         "team": "SEA"
       },
       {
-        "id": "8483668",
-        "name": "Nikke Kokko",
-        "team": "SEA"
-      },
-      {
         "id": "8476412",
         "name": "Jordan Binnington",
         "team": "STL"
@@ -8204,6 +8199,11 @@
         "team": "ANA"
       },
       {
+        "id": "8483668",
+        "name": "Nikke Kokko",
+        "team": "SEA"
+      },
+      {
         "id": "8484910",
         "name": "Victor Ostman",
         "team": "SEA"
@@ -8299,7 +8299,6 @@
         "team": "OTT"
       }
     ],
-    "tradesAsOf": "2026-12-11"
-  },
-  "tradeCheckedAt": "2026-12-12T11:10:47.365220+00:00"
+    "tradesAsOf": "2026-12-12"
+  }
 }
